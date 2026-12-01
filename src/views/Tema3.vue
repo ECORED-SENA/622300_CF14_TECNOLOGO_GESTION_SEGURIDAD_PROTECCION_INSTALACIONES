@@ -30,8 +30,8 @@
           p.mb-0 Las #[b acciones preventivas y correctivas] constituyen pilares centrales de los sistemas de gestión de calidad y del control operativo en seguridad privada. La #[b ISO 9001] establece que toda organización debe identificar desviaciones reales o potenciales, analizar sus causas y ejecutar acciones destinadas a evitar su recurrencia o materialización. En el contexto de la seguridad, estas acciones permiten mantener la confiabilidad del sistema, fortalecer la operación y asegurar el cumplimiento contractual. Para complementar estos conceptos, se dispone del siguiente recurso audiovisual:
       figure(data-aos="zoom-in").mb-5
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/oLgd6Wp_cew?si=BIFtl1Qk6AjMqHCd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-        figcaption Video. Acciones preventivas y correctivas
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/oLgd6Wp_cew?si=UKWnhfgixNSSblBJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+        figcaption Video. Acciones preventivas y correctivas:
       .row.justify-content-center.align-items-center.mb-5
         .col-xl.mb-4.mb-lg-0
           p La #[b acción preventiva] se define como la intervención destinada a eliminar las causas de una potencial no conformidad antes de que ocurra. Implica anticiparse a riesgos operativos, tecnológicos, administrativos o conductuales que podrían comprometer la prestación del servicio. La doctrina señala que la naturaleza preventiva de estas acciones está estrechamente relacionada con el análisis de riesgo, el seguimiento activo y la detección temprana de irregularidades.
@@ -386,8 +386,8 @@
       p.mb-5 La gestión de la información constituye un componente estructural del sistema de protección, cuyo objetivo es asegurar que los datos circulen de manera controlada y precisa entre los diferentes niveles de la organización, manteniendo su integridad y disponibilidad. Para complementar estos conceptos, se dispone del siguiente recurso audiovisual:
       figure(data-aos="zoom-in").mb-5
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/sSVQeNsLk-8?si=yiINYjcs8ILoKLkG" title="Gestión de la información" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-        figcaption Video. Gestión de la información en seguridad
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/SJD6Na2bWOE?si=ugRha27v9A8oPTvz" title="Gestión de la información" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+        figcaption Video. Gestión de la información
       p.mb-5 Los tipos de información en seguridad responden a diferentes necesidades operativas, técnicas, administrativas, legales y estratégicas:
       .bg-slider.mb-5
         .px-5
@@ -555,8 +555,8 @@
           p.mb-0 ISO (2015) señala que la mejora no se limita a corregir fallas o errores, sino que implica identificar oportunidades, optimizar procesos, prevenir no conformidades y aumentar la capacidad de la organización para satisfacer requisitos operativos y del cliente. En el ámbito de la seguridad privada, esto se traduce en ajustar procedimientos, fortalecer la capacidad de reacción, optimizar la gestión de la información y garantizar que los resultados operativos se alineen con los estándares de protección definidos. Para complementar este contenido, se dispone del siguiente recurso audiovisual:
       figure(data-aos="zoom-in").mb-5
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/sStjStiu2Lw?si=wPuGG12OFVAq4wFZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-        figcaption Video. Mejora en la NTC-ISO 9001:2015
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/0A1MhEh-giw?si=gEGh0I7z2uN2yrLG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+        figcaption Video. Gestión de la calidad
       .row.justify-content-center.align-items-center.mb-5
         .col-xl.mb-4.mb-lg-0
           p La norma indica que la organización debe determinar e implementar oportunidades de mejora para atender las necesidades actuales y futuras, considerando el análisis del desempeño del sistema, los resultados de auditorías, los incidentes ocurridos, los informes de satisfacción del cliente y el comportamiento de los procesos.
@@ -686,8 +686,8 @@
       p.mb-5 En el sector de la seguridad privada, las no conformidades afectan directamente la integridad del servicio y pueden manifestarse mediante fallas en los registros, rondas ejecutadas de manera inadecuada, dificultades en el manejo de equipos, omisiones en la verificación de accesos o deficiencias durante una emergencia. Para complementar este contenido, se dispone del siguiente recurso audiovisual:
       figure(data-aos="zoom-in").mb-5
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/sStjStiu2Lw?si=2ehpD2HafkwlHzFd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-        figcaption Video. No conformidades
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/LzS6cOcW0PM?si=fyvpFZ_lTosqXWzP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+        figcaption Video. ¿Qué hacer ante las "No conformidades"?
       p.mb-5 La literatura técnica distingue dos clases de no conformidades:
       .tarjeta--container.row.justify-content-center.mb-5.m-0(data-aos="zoom-in")
         .col-xl-6.col-md-10.tarjeta.color-acento-contenido.p-5.mb-4.mb-lg-0
@@ -810,8 +810,8 @@
       p.mb-5 En el Manual de Gestión de Crisis, señala que cada evento debe servir para identificar vulnerabilidades, corregir prácticas inadecuadas y ajustar los procedimientos operativos. Esta concepción convierte cada incidente en una oportunidad para perfeccionar el sistema de seguridad y evitar la recurrencia de errores o fallas. Para complementar este contenido, se dispone del siguiente recurso audiovisual:
       figure(data-aos="zoom-in").mb-5
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/9-hhEzzGMZg?si=8CZxRYnfdfUcAhC4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-        figcaption Video. Mejora continua
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/9-hhEzzGMZg?si=BElcq96wI2p8cmd8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+        figcaption Video. La mejora continua en las organizaciones; generalidades:
       p La mejora continua se desarrolla como un ciclo permanente de #[b revisión, aprendizaje y adaptación]. No consiste únicamente en corregir errores puntuales, sino en mantener un seguimiento activo de los procedimientos, los equipos, la documentación, la conducta del personal y la capacidad de respuesta.
       p.mb-5 El proceso de mejora debe ser sistemático y documentado, incorporando los resultados del análisis de cada incidente y la información proveniente de auditorías, supervisiones, reportes y evaluaciones del servicio.
       .titulo-tercer-nivel.mb-5(data-aos="fade-right")
@@ -989,8 +989,8 @@
           p.mb-0 Según ISO (2015), todo sistema de gestión debe contar con mecanismos formales que permitan planificar, ejecutar y verificar acciones destinadas a resolver no conformidades, atender hallazgos de auditoría y consolidar mejoras continuas. En este contexto, el plan de mejoramiento constituye la operacionalización del #[b ciclo PHVA (Planificar-Hacer-Verificar-Actuar)], articulando las causas identificadas con las acciones propuestas y los resultados esperados. Para complementar este contenido, se dispone del siguiente recurso audiovisual:
       figure(data-aos="zoom-in").mb-5
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/TB9KMt0jrUg?si=JqYMrI6jeaSq_6ug" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-        figcaption Video. Plan de mejoramiento
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/sStjStiu2Lw?si=4PZUUvaUWnp5ojb2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+        figcaption Video. Actividades del plan de mejora
       .bloque-texto-g.bloque-texto-g--inverso.color-secundario.p-3.p-sm-4.p-md-5.mb-5(data-aos="zoom-in")
         .bloque-texto-g__img(
           :style="{ backgroundImage: `url(${require_src('@/assets/curso/temas/t3/img91.jpg')})` }")
@@ -1132,8 +1132,8 @@
       p.mb-5 Para complementar el proceso de elaboración del plan, se dispone del siguiente recurso audiovisual:
       figure(data-aos="zoom-in").mb-5
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/itQPZCMtpQg?si=3Sbq34Wrj0QKKkT1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-        figcaption Video. Elaboración del plan de mejoramiento organizacional
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/itQPZCMtpQg?si=nIyft2wM0UQSXKz-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+        figcaption Video. Componentes de un plan de mejora
       .row.justify-content-center.align-items-center.mb-5
         .col-xl-8
           .caja-5(data-aos="flip-up").p-4
