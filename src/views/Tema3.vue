@@ -31,7 +31,7 @@
       figure(data-aos="zoom-in").mb-5
         .video
           iframe(width="560" height="315" src="https://www.youtube.com/embed/oLgd6Wp_cew?si=UKWnhfgixNSSblBJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-        figcaption Video. Acciones preventivas y correctivas:
+        figcaption Video. Acciones preventivas y correctivas
       .row.justify-content-center.align-items-center.mb-5
         .col-xl.mb-4.mb-lg-0
           p La #[b acción preventiva] se define como la intervención destinada a eliminar las causas de una potencial no conformidad antes de que ocurra. Implica anticiparse a riesgos operativos, tecnológicos, administrativos o conductuales que podrían comprometer la prestación del servicio. La doctrina señala que la naturaleza preventiva de estas acciones está estrechamente relacionada con el análisis de riesgo, el seguimiento activo y la detección temprana de irregularidades.
@@ -260,7 +260,7 @@
               .row.justify-content-center.align-items-center
                 .col-xl-6.mb-4
                   h4 Fuentes tecnológicas
-                  p.mb-0 Incluyen registros de cámaras CCTV, logs de paneles de alarma, historiales de sensores, grabaciones, capturas de pantalla, sistemas de control de acceso, registros biométricos y reportes del software de monitoreo.
+                  p.mb-0 Incluyen registros de cámaras CCTV, #[i logs] de paneles de alarma, historiales de sensores, grabaciones, capturas de pantalla, sistemas de control de acceso, registros biométricos y reportes del #[i software] de monitoreo.
                 .col-xl-6
                   figure
                     img(src='@/assets/curso/temas/t3/img19.png', alt='' style="max-width: 500px").m-auto
@@ -386,9 +386,9 @@
       p.mb-5 La gestión de la información constituye un componente estructural del sistema de protección, cuyo objetivo es asegurar que los datos circulen de manera controlada y precisa entre los diferentes niveles de la organización, manteniendo su integridad y disponibilidad. Para complementar estos conceptos, se dispone del siguiente recurso audiovisual:
       figure(data-aos="zoom-in").mb-5
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/SJD6Na2bWOE?si=ugRha27v9A8oPTvz" title="Gestión de la información" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/sSVQeNsLk-8" title="Gestión de la información" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
         figcaption Video. Gestión de la información
-      p.mb-5 Los tipos de información en seguridad responden a diferentes necesidades operativas, técnicas, administrativas, legales y estratégicas:
+      p.mb-5 Los tipos de información en seguridad responden a diferentes necesidades operativas, técnicas, administrativas, legales y estratégicas:      
       .bg-slider.mb-5
         .px-5
           .ajuste-slider(data-aos="zoom-in")
@@ -417,7 +417,7 @@
               .row.justify-content-center.align-items-center
                 .col-xl-6.mb-4
                   h4 Información legal
-                  p.mb-0 Comprende permisos, contratos, obligaciones normativas, derechos de acceso y lineamientos regulatorios vinculados con la prestación del servicio (DEAS, 2009).
+                  p.mb-0 Comprende permisos, contratos, obligaciones normativas, derechos de acceso y lineamientos regulatorios vinculados con la prestación del servicio (DEAS – J. Delgado Asociados, s. f.).
                 .col-xl-6
                   figure
                     img(src='@/assets/curso/temas/t3/img37.png', alt='' style="max-width: 500px").m-auto
@@ -470,7 +470,7 @@
                     .col-8
                       img(src='@/assets/curso/temas/t3/img44.svg' style="max-width: 90px").m-auto
                   h4.mb-3.estilo-text Documentos técnicos
-                  p.mb-0.text-center Incluyen manuales de equipos, reportes de mantenimiento, diagramas eléctricos, configuraciones de software y planos necesarios para respaldar el funcionamiento de los componentes tecnológicos.
+                  p.mb-0.text-center Incluyen manuales de equipos, reportes de mantenimiento, diagramas eléctricos, configuraciones de #[i software] y planos necesarios para respaldar el funcionamiento de los componentes tecnológicos.
                 .tarjeta.color-acento-botones.p-4
                   .row.justify-content-center.mb-3
                     .col-8
@@ -807,7 +807,7 @@
           :style="{ backgroundImage: `url(${require_src('@/assets/curso/temas/t3/img71.jpg')})` }")
         .bloque-texto-g__texto.p-4
           p En los sistemas de seguridad privada, la #[b mejora continua] constituye un principio estructural que permite que el servicio evolucione de acuerdo con los riesgos emergentes, los cambios tecnológicos y las lecciones aprendidas de los incidentes.
-      p.mb-5 En el Manual de Gestión de Crisis, señala que cada evento debe servir para identificar vulnerabilidades, corregir prácticas inadecuadas y ajustar los procedimientos operativos. Esta concepción convierte cada incidente en una oportunidad para perfeccionar el sistema de seguridad y evitar la recurrencia de errores o fallas. Para complementar este contenido, se dispone del siguiente recurso audiovisual:
+      p.mb-5 En el Manual de Gestión de Crisis, se señala que cada evento debe servir para identificar vulnerabilidades, corregir prácticas inadecuadas y ajustar los procedimientos operativos. Esta concepción convierte cada incidente en una oportunidad para perfeccionar el sistema de seguridad y evitar la recurrencia de errores o fallas. Para complementar este contenido, se dispone del siguiente recurso audiovisual:
       figure(data-aos="zoom-in").mb-5
         .video
           iframe(width="560" height="315" src="https://www.youtube.com/embed/9-hhEzzGMZg?si=BElcq96wI2p8cmd8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
@@ -860,7 +860,7 @@
           figure
             img(src='@/assets/curso/temas/t2/img21.svg', alt='' style="width: 85px").m-auto
         .col-xl
-          p.mb-0 La incorporación de nuevas medidas, como la ampliación de rondas, la verificación cruzada mediante CCTV o el fortalecimiento del registro documental, forma parte del proceso de mejora continua (DEAS, 2009). El personal debe recibir capacitación sobre los cambios implementados, puesto que una consigna actualizada no produce los resultados esperados si el operador no comprende cómo aplicarla. La capacitación permite consolidar el cambio y completar el ciclo de actualización operativa. Un sensor de movimiento que no reporta un ingreso real permite comprender la aplicación de este proceso. Ante una situación de este tipo, la actuación debe seguir una secuencia claramente establecida:
+          p.mb-0 La incorporación de nuevas medidas, como la ampliación de rondas, la verificación cruzada mediante CCTV o el fortalecimiento del registro documental, forma parte del proceso de mejora continua (DEAS – J. Delgado Asociados, s. f.). El personal debe recibir capacitación sobre los cambios implementados, puesto que una consigna actualizada no produce los resultados esperados si el operador no comprende cómo aplicarla. La capacitación permite consolidar el cambio y completar el ciclo de actualización operativa. Un sensor de movimiento que no reporta un ingreso real permite comprender la aplicación de este proceso. Ante una situación de este tipo, la actuación debe seguir una secuencia claramente establecida:
       .bg-slider.mb-5
         .px-5
           .ajuste-slider(data-aos="zoom-in")
@@ -968,7 +968,7 @@
           figure
             img(src='@/assets/curso/temas/t3/img89.png', alt='' style="width: 500px").m-auto
         .col-xl
-          p Las normas que orientan la mejora continua incluyen principalmente la #[b NTC-ISO 9001:2015], la #[b NTC-ISO 31000] para la gestión del riesgo y las directrices relacionadas con la calidad operativa y la gestión de emergencias. ASIS (2011) sostiene que la mejora continua debe vincular los procesos de evaluación, retroalimentación, entrenamiento y reformulación del plan de seguridad, garantizando que el sistema sea dinámico y resiliente.
+          p Las normas que orientan la mejora continua incluyen principalmente la #[b NTC-ISO 9001:2015], la #[b NTC-ISO 31000] para la gestión del riesgo y las directrices relacionadas con la calidad operativa y la gestión de emergencias. ASIS (2011a) sostiene que la mejora continua debe vincular los procesos de evaluación, retroalimentación, entrenamiento y reformulación del plan de seguridad, garantizando que el sistema sea dinámico y resiliente.
           .caja-1(data-aos="fade-left")
             p.mb-0 La incorporación de estas normas permite que el servicio de seguridad evolucione permanentemente, responda a las amenazas actuales y mantenga altos estándares de confiabilidad y profesionalismo.
       Separador
@@ -1087,7 +1087,7 @@
             .col-xl-7.order-1.order-lg-2.mb-4.mb-lg-0
               h4.txt--purpura.mb-4 Planes de fortalecimiento o desarrollo
               p Buscan optimizar las capacidades organizacionales, modernizar procesos o mejorar la infraestructura. 
-              p.mb-0 #[b Ejemplo:] instalar un nuevo software de monitoreo que integre CCTV, alarmas e informes operativos.
+              p.mb-0 #[b Ejemplo:] instalar un nuevo #[i software] de monitoreo que integre CCTV, alarmas e informes operativos.
         .py-3.py-md-4(titulo="Planes de innovación o transformación organizacional")
           .row.justify-content-center.align-items-center
             .col-xl-5.order-2.order-lg-1

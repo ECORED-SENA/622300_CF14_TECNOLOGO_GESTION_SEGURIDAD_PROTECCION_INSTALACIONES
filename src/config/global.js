@@ -400,7 +400,7 @@ export default {
         {
           nombre: 'Claudia Johanna Gómez Pérez',
           cargo:
-            'Profesional 06 - Responsable Ecosistema Virtual de Recursos Educativos Digitales',
+            'Profesional 06. Responsable Ecosistema Virtual de Recursos Educativos Digitales ',
           centro: 'Centro Agroturístico - Regional Santander',
         },
       ],
@@ -418,25 +418,25 @@ export default {
           nombre: 'Leonardo Camacho Acevedo',
           cargo: 'Experto temático',
           centro:
-            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+            'Centro de Gestión Administrativa – Regional Distrito Capital',
         },
         {
           nombre: 'Alba Mireya Orjuela Toro',
           cargo: 'Experta temática',
           centro:
-            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+            'Centro de Gestión Administrativa – Regional Distrito Capital',
         },
         {
           nombre: 'Juan Pablo Cristancho Cubillos',
           cargo: 'Experto temático',
           centro:
-            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+            'Centro de Gestión Administrativa – Regional Distrito Capital',
         },
         {
           nombre: 'María Angelica Gómez Morales',
           cargo: 'Experta temática',
           centro:
-            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+            'Centro de Gestión Administrativa – Regional Distrito Capital',
         },
         {
           nombre: 'Paola Alexandra Moya Peralta',
@@ -456,7 +456,7 @@ export default {
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: 'Cristian Feranando Martínez Sánchez ',
+          nombre: 'Cristian Fernando Martinez Sánchez',
           cargo: 'Desarrollador <i>full stack</i>',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',

@@ -192,7 +192,7 @@
       figure(data-aos="zoom-in").mb-5
         .video
           iframe(width="560" height="315" src="https://www.youtube.com/embed/i6dVhxVyws0?si=XwsZQpLY5WX37l9y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-        figcaption Video. Seguimiento y evaluación del proceso de servicio al cliente - Introducción:
+        figcaption Video. Seguimiento y evaluación del proceso de servicio al cliente - Introducción
       .caja-4.mb-5(data-aos="zoom-in")
         .row.align-items-center
           .col-xl.order-2.order-lg-1.caja-2_p

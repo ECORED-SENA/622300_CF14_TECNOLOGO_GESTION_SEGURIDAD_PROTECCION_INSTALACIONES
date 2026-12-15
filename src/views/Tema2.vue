@@ -20,7 +20,7 @@
         .col-xl
           p En el panorama empresarial contemporáneo, las organizaciones que continúan tratando la evaluación del servicio al cliente como un informe operativo retrospectivo están cediendo activamente cuota de mercado frente a competidores que la emplean como una herramienta estratégica predictiva. La capacidad de una empresa para escuchar, comprender y actuar sobre la voz de sus clientes ya no constituye únicamente una función de soporte, sino un motor de diferenciación y una fuente sostenible de ventaja competitiva que determina su relevancia y supervivencia.
           .caja-1(data-aos="fade-left")
-            p.mb-0 El propósito de esta cartilla es servir como guía integral para profesionales y directivos interesados en diseñar e implementar sistemas robustos y eficaces de evaluación del servicio al cliente. Para ello, se abordan metodologías y herramientas clave, desde la construcción de encuestas y cuestionarios hasta la aplicación de métricas de fidelización, con el propósito de transformar los datos de los clientes en inteligencia accionable.
+            p.mb-0 El propósito de este componente formativo es servir como guía integral para profesionales y directivos interesados en diseñar e implementar sistemas robustos y eficaces de evaluación del servicio al cliente. Para ello, se abordan metodologías y herramientas clave, desde la construcción de encuestas y cuestionarios hasta la aplicación de métricas de fidelización, con el propósito de transformar los datos de los clientes en inteligencia accionable.
       .row.align-items-center.mb-0
         .col-xl-auto.d-none.d-xl-block(data-aos="zoom-in")
           figure
