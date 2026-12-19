@@ -811,7 +811,7 @@
       figure(data-aos="zoom-in").mb-5
         .video
           iframe(width="560" height="315" src="https://www.youtube.com/embed/9-hhEzzGMZg?si=BElcq96wI2p8cmd8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-        figcaption Video. La mejora continua en las organizaciones; generalidades:
+        figcaption Video. La mejora continua en las organizaciones; generalidades
       p La mejora continua se desarrolla como un ciclo permanente de #[b revisión, aprendizaje y adaptación]. No consiste únicamente en corregir errores puntuales, sino en mantener un seguimiento activo de los procedimientos, los equipos, la documentación, la conducta del personal y la capacidad de respuesta.
       p.mb-5 El proceso de mejora debe ser sistemático y documentado, incorporando los resultados del análisis de cada incidente y la información proveniente de auditorías, supervisiones, reportes y evaluaciones del servicio.
       .titulo-tercer-nivel.mb-5(data-aos="fade-right")
